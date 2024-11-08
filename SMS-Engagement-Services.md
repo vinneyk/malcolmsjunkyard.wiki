@@ -6,6 +6,7 @@ Users can initiate registration by texting a keyword, for example "ROCK", to the
 
 ```mermaid
 sequenceDiagram
+    autonumber
     participant User Phone
     participant Twilio
     participant Azure Function
@@ -29,6 +30,7 @@ Admins can trigger sending a message to registered users by texting "promote [bo
 
 ```mermaid
 sequenceDiagram
+    autonumber
     participant User Phone
     participant Twilio
     participant Azure Function
